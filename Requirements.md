@@ -4,13 +4,13 @@
 ## Functional requirements
 
 1. A player should be able to start a game.
-  1b. The player will chose how many characters to be inside the game. The characters are randomized.
-  1c. A map is randomized.
-  1d. Monstersspawns are randomized.
+ * 1b. The player will chose how many characters to be inside the game. The characters are randomized.
+ * 1c. A map is randomized.
+ * 1d. Monstersspawns are randomized.
 2. A die is used to walk troughout the map. 
 3. In the game random monsters should spawn. The player will fight it with the characters.
 4. Win the game by finding the boss and kill it.
-  4b. At the start of each game one of the randomized monsters are selected as the boss.
+ * 4b. At the start of each game one of the randomized monsters are selected as the boss.
 
 ## Non-functional requirements.
 
