@@ -11,6 +11,11 @@
 3. In the game random monsters should spawn. The player will fight it with the characters.
 4. Win the game by finding the boss and kill it.
  * 4b. At the start of each game one of the randomized monsters are selected as the boss.
+5. The players characters will fight the monsters.
+  * 5a The die dtermines who will strike first in the fight.
+  * 5b Stats are used to determine outcome.
+  * 5c When a characters or monsters health has reached 0, they die.
+  * 5d If all characters die, the game is over.
 
 ## Non-functional requirements.
 
