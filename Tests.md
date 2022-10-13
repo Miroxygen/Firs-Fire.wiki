@@ -20,3 +20,7 @@ Functional requirements 2.
 "A die is used."
 
 Make automatic tests to test the die.
+
+UC2
+
+Test that the battles between characters and monsters are calculated correctly.
