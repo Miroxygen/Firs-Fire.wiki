@@ -300,6 +300,56 @@ Output.
 * The text will display either, "You diead! Better luck next time." or "Monster has died! You won this time."
 depending on who diead.
 
+## UC10 Requirement 5d.
+
+**"If all characters die, the game is over."**
+
+**Prerequisite**
+
+UC6.
+
+**Main scenario**
+
+1. When all characters are dead, the game is over.
+
+**Alternative scenario**
+
+None.
+
+Testcase 1.0.
+
+Input. 
+
+* Fight the monsters until you have no living character left
+when your current character dies.
+* Click the button "End battle".
+
+Output.
+
+* When one character dies the next one in line becomes available for fight and is pushed up.
+The monsters health is the same.
+
+![Skärmbild 2022-10-17 084601](https://user-images.githubusercontent.com/89847326/196107960-b60aa947-d625-4f28-984d-72f0f61a3437.png)
+
+First character dies.
+
+![Skärmbild 2022-10-17 084805](https://user-images.githubusercontent.com/89847326/196107995-0b0faf37-241d-46c6-8381-d5b5ce753ace.png)
+
+Second character dies.
+
+* When the last character is dead, and the "End battle" button is pressed, the game window disapperears and a new 
+window appears. It has a red background and a white text reading "Winning isn't everything".
+
+![image](https://user-images.githubusercontent.com/89847326/196108250-fbfd420c-18b6-4121-9fdd-719b3b036d5c.png)
+Last character dies.
+
+![Skärmbild 2022-10-17 084855](https://user-images.githubusercontent.com/89847326/196108285-d4b2c22d-331d-43e0-a566-ca3387496b2e.png)
+End screen.
+
+
+
+
+
 
 ## Automatic tests
 
