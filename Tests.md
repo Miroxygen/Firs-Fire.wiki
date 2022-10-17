@@ -1,6 +1,8 @@
 # Manual tests
 
-## UC1 - Requirement 1b. "The player will chose how many characters to be inside the game. The characters are randomized"
+## UC1 - Requirement 1b. 
+
+**"The player will chose how many characters to be inside the game. The characters are randomized"**
 
 ### Specification
 
@@ -38,7 +40,9 @@ blue square is a button with the text "Randomize map".
 ![Skärmbild 2022-10-17 073852](https://user-images.githubusercontent.com/89847326/196097482-02057951-3d75-4c43-ab45-71c26a2104cc.png)
 
 
-## UC22 - Requirement 1c. "A map is randomized."
+## UC2 - Requirement 1c. 
+
+**"A map is randomized."**
 
 Prerequisites : 
 
@@ -67,15 +71,35 @@ Outut.
 
 ![Skärmbild 2022-10-17 074623](https://user-images.githubusercontent.com/89847326/196098536-3014c0c9-192a-4118-8759-fece68a04cc8.png)
 
+## UC3 Requirement 1d.
+
+Prerequisite.
+
+Have done UC1.
+
+**"Monstersspawns are randomized."**
+
+**Mainscenario**
+
+1. Four new monsters are randomized.
+
+**No monsters are randomized.**
+
+Testcase 1.0
+
+Input.
+
+* Inspect the pages HTML.
+* Find a div named "monsterHolder" and a div named "bossHolder" (check the picture for parentage).
 
 
+Output.
 
-Test on the webpage that a game is functional.
-1. Test to create characters.
-2. Test that a map is randomized.
-3. Test that the die is working.
-4. Test that monsterfights are working.
-5. Test that winning the game is working.
+* monsterHolder should contain three random-monster-card children.
+* bossHolder should contain one random-monster-card child.
+
+![Skärmbild 2022-10-17 075632](https://user-images.githubusercontent.com/89847326/196100003-ae3fa2c1-f156-424d-8a20-8f5f7ba700e4.png)
+
 
 
 ## Automatic tests
