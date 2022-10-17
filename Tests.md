@@ -314,7 +314,7 @@ UC6.
 
 **Alternative scenario**
 
-None.
+UC10. (If you don't die)
 
 Testcase 1.0.
 
@@ -340,15 +340,59 @@ Second character dies.
 * When the last character is dead, and the "End battle" button is pressed, the game window disapperears and a new 
 window appears. It has a red background and a white text reading "Winning isn't everything".
 
-![image](https://user-images.githubusercontent.com/89847326/196108250-fbfd420c-18b6-4121-9fdd-719b3b036d5c.png)
+
+![Skärmbild 2022-10-17 084838](https://user-images.githubusercontent.com/89847326/196108423-dc582f43-aa12-4249-b4a3-c989e897b163.png)
 Last character dies.
 
 ![Skärmbild 2022-10-17 084855](https://user-images.githubusercontent.com/89847326/196108285-d4b2c22d-331d-43e0-a566-ca3387496b2e.png)
 End screen.
 
 
+## UC11 Requirement 4.
+
+**Prerequisite**
+
+UC6.
+
+**"Win the game by finding the boss and kill it."**
+
+**Mainscenario**
+1. Win all the regular monster fights.
+2. Get the monster event.
+3. The boss will appear.
+4. Kill it.
+
+**Alternative scenario**
+
+UC10. (If all your characters die)
+
+Testcase 1.0
+
+Input.
+
+* Start the game with four players, this will make it easier to win.
+* Do the events until you've killed all three regular monsters.
+* Get the monster event again, this time the boss will appear.
+* Kill the boss.
+* Press the "End battle" button.
+
+Output.
+
+* Do UC1 (but with four players) , 2, 3 and 4.
+* All three regular monsters are defeated.
+* When the boss arrives, the battle windows text is different,
+and the event text too.
+
+![Skärmbild 2022-10-17 085831](https://user-images.githubusercontent.com/89847326/196109716-2a47981c-f809-4bde-a9ae-af22a3bd6e8b.png)
+Bossbattle text.
+
+* When the button is pressed, the game window is removed.
+* A new end screen appears. 
+* It has a green background and black text that says "Congratulations! You won the game.".
 
 
+![Skärmbild 2022-10-17 090019](https://user-images.githubusercontent.com/89847326/196109964-6678c4af-91da-4b8d-bc24-67b57c8abb2c.png)
+End screen.
 
 
 ## Automatic tests
