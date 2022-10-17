@@ -397,13 +397,24 @@ End screen.
 
 ## Automatic tests
 
-UC1
+### Check all tests code in the test-feature branch.
 
-Functional requirements 2.
-"A die is used."
+**Testing BattleCalculator**
 
-Make automatic tests to test the die.
+![Skärmbild 2022-10-17 090241](https://user-images.githubusercontent.com/89847326/196110276-8b58cf0b-b7d1-41c8-9155-a6dd23b7bad3.png)
 
-UC2
 
-Test that the battles between characters and monsters are calculated correctly.
+**Testing WillChanceOccurCalculator**
+
+![Skärmbild 2022-10-17 090320](https://user-images.githubusercontent.com/89847326/196110372-d3c6ad0b-be24-43ea-81a4-d3f4a13a5e27.png)
+
+
+**Testing Die**
+
+![Skärmbild 2022-10-17 090353](https://user-images.githubusercontent.com/89847326/196110470-c9d9ccfb-afe4-40af-a5b9-863354047c36.png)
+
+
+**Testing ResistanceCalculator**
+
+![Skärmbild 2022-10-17 090439](https://user-images.githubusercontent.com/89847326/196110590-e2d80cff-1701-4696-882b-09d0e52c9680.png)
+
