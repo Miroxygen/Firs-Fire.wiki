@@ -100,6 +100,205 @@ Output.
 
 ![Skärmbild 2022-10-17 075632](https://user-images.githubusercontent.com/89847326/196100003-ae3fa2c1-f156-424d-8a20-8f5f7ba700e4.png)
 
+## UC4 Requirement 4b.
+
+**Prerequisite**
+
+Having done UC3.
+
+**"At the start of each game one of the randomized monsters are selected as the boss"**
+
+**Mainscenario**
+
+1. One of the monsters are selected as boss.
+
+**Alternative scenario**
+
+None.
+
+Testcase 1.0
+
+Input.
+* From UC3, check that the bossHolder really holds a random-monster-card child.
+
+Output.
+
+* bossHolder contains a random-monster child.
+
+## UC5 Requirement 2.
+
+**A die is used to walk troughout the map**
+
+**Prerequisite.**
+
+UC1 and UC2.
+
+**Mainscenario**
+
+1. Player rolls die.
+2. Piece walks according to the die value.
+
+**Alternative scenario**
+
+None.
+
+Testcase 1.0
+
+Input.
+
+* Click on the button "I want this map!"
+* Click on "Roll die."
+* Look at the new position for the piece on the map.
+
+## UC6 Requirement 2b. 
+
+**"In the game random monsters should spawn. The player will fight it with the characters."**
+
+**Prerequisite**
+
+UC5.
+
+**Mainscenario**
+
+1. A random monster event occurs and a monster appears.
+
+**Alternative scenario**
+
+None.
+
+Testcase 1.0
+
+Input.
+
+* Roll the die untiil you get the monsterevent.
+
+Output.
+
+* The battlescreen appears. 
+* It contains a white box with the text "BATTLE!" and a blue button with the text "Charcter turn".
+* On the right side a monster has spawned.
+* On the left, the characters sheet is automatically "clicked" up.
+* On top of the monster and character are two respective healthbars.
+
+![Skärmbild 2022-10-17 081015](https://user-images.githubusercontent.com/89847326/196101656-811f8a68-97f6-4a58-8e7d-09fbc9785d73.png)
+
+## UC7 Requirement 5.
+
+**"The players characters will fight the monsters."**
+
+**Prerequisite**
+
+UC6.
+
+**Mainscenario**
+
+1. The player will strike the monster.
+2. The monster will strike the player.
+3. One of them will eventually die.
+
+**Alternative scenario**
+
+None.
+
+Input.
+
+* Press the button "Character strike".
+* Press the button "Monster strike"
+* Repeat 1 and two until either the monster or characters health is 0.
+
+Output.
+
+* A new text will appear below the strike button telling the outcome of the strike.
+If its a damaging strike the healthbar should show the visual difference. If its a dodge 
+nothing will happen to the healthbar.
+
+![Skärmbild 2022-10-17 082223](https://user-images.githubusercontent.com/89847326/196103859-0c6a7b9b-9005-4e6d-89e5-68bd8afad2e5.png)
+
+* Eithers health will reach 0, displaying 0 below the healthbar and changing the text accordingly.
+
+![Skärmbild 2022-10-17 082414](https://user-images.githubusercontent.com/89847326/196103893-9be9b1a2-954a-46d5-9847-3fa891fea32e.png)
+
+## UC8 Requirement 5a.
+
+**"Player always strikes first in the fight."**
+
+**Prerequisite**
+
+UC6.
+
+**Mainscenario**
+
+1. The strike button reads "Character strike."
+
+**Alternative scenario**
+
+None.
+
+Input.
+
+* Do UC6.
+* Check the text on the strikebutton.
+
+Output.
+
+* Strike button reads "Character strike".
+
+## UC9 Requirement 5b. 
+
+**"Stats are used to determine outcome."**
+
+**Prerequisite**
+
+UC6.
+
+**Mainscenario**
+
+1. Character and monster constistuion should determine health, and be 10 times greater.
+
+**Alternative scenario**
+
+None.
+
+Testcase 1.0
+
+Input.
+
+* Do UC6.
+* Check character and monster constisuion and their healthbar numbers.
+
+Output.
+
+* The constisuion should be 10 times greater than the healthbar number.
+
+
+## UC9 Requirement 5c. 
+
+**"When a characters or monsters health has reached 0, they die."**
+
+**Prerequisite**
+
+UC6.
+
+**Mainscenario**
+
+1. When a healthbar number reaches zero, corresponding entity will die.
+
+**Alternative scenario**
+
+None.
+
+Testcase 1.0
+
+Input.
+
+* Do UC6 until mainscenario point 3 happens.
+* Check that the one with 0 health has died.
+
+Output.
+
+* One of the healthbar numbers are 0.
+* The text will display either, "You diead! Better luck next time." or "Monster has died! You won this time."
+depending on who diead.
 
 
 ## Automatic tests
