@@ -1,8 +1,74 @@
-# Tests
+# Manual tests
 
-## Manual tests
+## UC1 - Requirement 1b. "The player will chose how many characters to be inside the game. The characters are randomized"
 
-UC1
+### Specification
+
+**Mainscenario**
+1. The selected number of characters are generated.
+
+**Alternative scenarious**
+
+None.
+
+Testcase 1.0
+
+Input.
+
+*. Click on the button "New Game".
+*. In the select box, next to the text "How many characters do you want in the game?", select 3.
+*. Click on the button "Start game".
+
+Output.
+
+* A big grey screen should appear when clicking on New Game.
+* To the left is a long box with instructions on how to play.
+* In the screen the text "How many characters do you want in the game?" exists, as well
+ as a select box with the number 1-4, and a big button with the text "Start game."
+
+![Screenshot 2022-10-17 at 07-37-49 Document](https://user-images.githubusercontent.com/89847326/196097389-f25b6fd4-ad79-4bd4-ba34-f2feb83fd93a.png)
+
+* When the game has started these things should be replaced by, on the right, a text on the top called
+ "Monster". 
+* In the middle a blue square which contains what looks like a little figurine. Below the
+blue square is a button with the text "Randomize map". 
+* To the left, in the top, is a text "Characters".
+* Below is a column with three grey balls.
+
+![Skärmbild 2022-10-17 073852](https://user-images.githubusercontent.com/89847326/196097482-02057951-3d75-4c43-ab45-71c26a2104cc.png)
+
+
+## UC22 - Requirement 1c. "A map is randomized."
+
+Prerequisites : 
+
+Have done UC1.
+
+### Specification 
+
+**Mainscenario**
+
+1. A map is randomized.
+
+**Alternative scenarious**
+
+None.
+
+Testcase 1.0
+
+Input.
+
+* Click on the button "Randomize map."
+
+Outut.
+
+* In the the blue box, different green, grey and red/orange spots should have appeared.
+* Below it a new button with text "I want this map!".
+
+![Skärmbild 2022-10-17 074623](https://user-images.githubusercontent.com/89847326/196098536-3014c0c9-192a-4118-8759-fece68a04cc8.png)
+
+
+
 
 Test on the webpage that a game is functional.
 1. Test to create characters.
